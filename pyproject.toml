@@ -1,0 +1,17 @@
+[project]
+name = "turtle-soup"
+version = "0.1.0"
+description = "Turtle Soup AI"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "beautifulsoup4>=4.13.4",
+    "dicttoxml>=1.7.16",
+    "lxml>=6.0.0",
+    "openai>=1.93.0",
+    "pocketflow>=0.0.2",
+    "pydantic>=2.11.7",
+    "python-dotenv>=1.1.1",
+    "pyyaml>=6.0.2",
+    "xmltodict>=0.14.2",
+]
